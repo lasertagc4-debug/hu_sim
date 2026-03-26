@@ -5,3 +5,4 @@ azure-keyvault-secrets==4.7.0
 openai==0.28.0
 Flask==2.3.2
 flask-socketio==5.3.4
+PyQt5==5.15.11
